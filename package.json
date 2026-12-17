@@ -20,7 +20,8 @@
     "antd": "^5.26.0",
     "next": "^15.5.0",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "@ant-design/v5-patch-for-react-19": "^1.0.3"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
